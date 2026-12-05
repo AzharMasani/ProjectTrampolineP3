@@ -8,6 +8,25 @@
 - Force-pushing to `main` and deleting `main` are blocked.
 - Only the repository owner can bypass these rules.
 
+## Sharing ideas
+
+Ideas go in the [`ideas/`](ideas/) folder, one Markdown file per idea, submitted through a pull request.
+
+**File naming scheme:**
+
+```
+YYYY-MM-DD_github-username_short-title.md
+```
+
+- `YYYY-MM-DD`: the date you created the idea
+- `github-username`: your GitHub username, lowercase
+- `short-title`: 2–5 lowercase words joined by hyphens
+- Underscores separate the parts; hyphens join words. No spaces.
+
+**Example:** `ideas/2026-12-05_azharmasani_bounce-height-tracker.md`
+
+See [`ideas/README.md`](ideas/README.md) for the idea template.
+
 ## Getting started
 
 ### 1. Accept the invite
