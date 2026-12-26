@@ -22,6 +22,11 @@ Show room availability on a linear timeline, with time running from left to righ
 - **Option A: One combined calendar.** Every room appears on the same timeline, and each row is a room. This makes it easy to compare rooms at a glance.
 - **Option B: One tab per room.** Users switch tabs to choose a room and see a linear timeline for just that room.
 
+### Possible added features
+- **Setup and cleanup time:** show the time needed before and after each event in its own color.
+- **Waitlist:** let people join a waitlist for a booked time and get notified if it opens up.
+- **Room usage view:** show staff which rooms and times are busiest and which are often empty.
+
 ### Related idea
 This could work alongside the Event Request Triage System proposed by `aizapizza123`. That system checks requested dates and times against a sample master calendar, and this calendar could show the same availability visually.
 
