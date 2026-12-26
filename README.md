@@ -29,88 +29,83 @@ See [`ideas/README.md`](ideas/README.md) for the idea template.
 
 ## Getting started
 
+You only need a web browser and a free GitHub account. Nothing to install.
+
 ### 1. Accept the invite
 Check your email (or https://github.com/notifications) and accept the collaborator invitation.
 
-### 2. Clone the repo
-```bash
-git clone https://github.com/AzharMasani/ProjectTrampolineP3.git
-cd ProjectTrampolineP3
-```
+### 2. Open the repository
+Go to https://github.com/AzharMasani/ProjectTrampolineP3 and make sure you are signed in.
 
-### 3. Set your name and email (once per machine)
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
-```
+## Everyday workflow (all in your browser)
 
-## Everyday workflow
+### 1. Create a branch and add or edit a file
 
-### 1. Start from an up-to-date `main`
-```bash
-git checkout main
-git pull
-```
+**To edit an existing file:**
+1. Open the file in the repository and click the **pencil icon** (Edit this file).
+2. Make your changes.
+3. Click **Commit changes...**.
 
-### 2. Create a branch for your change
-Use a short, descriptive name.
-```bash
-git checkout -b feature/short-description
-```
+**To add a new file:**
+1. Go to the folder where it belongs (for example `ideas/`).
+2. Click **Add file** → **Create new file**.
+3. Type the file name (including `.md`) and write your content.
+4. Click **Commit changes...**.
 
-### 3. Make changes and commit
-```bash
-git status                 # see what changed
-git add <file>             # or: git add .  (stage everything)
-git commit -m "Describe what you changed and why"
-```
+**To upload a file:** click **Add file** → **Upload files**, drag your files in, then click **Commit changes...**.
 
-### 4. Push your branch
-```bash
-git push -u origin feature/short-description
-```
+In the commit dialog:
+- Write a short message describing what you changed and why.
+- Choose **Create a new branch for this commit and start a pull request**.
+- Give the branch a short, descriptive name, such as `feature/short-description`.
+- Click **Propose changes**.
 
-### 5. Open a pull request
-Go to https://github.com/AzharMasani/ProjectTrampolineP3, click **Compare & pull request**, describe your change, and request a reviewer.
+Because `main` is protected, you can never commit straight to it. Always pick the new-branch option.
 
-### 6. Get 1 approval, then merge
-After a reviewer approves, click **Merge pull request**. If you push more commits after approval, ask for a fresh review.
+### 2. Open a pull request
+After **Propose changes**, GitHub opens the **Open a pull request** page.
+1. Write a title and a short description of your change.
+2. In the right sidebar, click **Reviewers** and pick a reviewer.
+3. Click **Create pull request**.
 
-### 7. Clean up
-```bash
-git checkout main
-git pull
-git branch -d feature/short-description
-```
+If you closed that page, go to the **Pull requests** tab and click **Compare & pull request** next to your branch.
+
+### 3. Get 1 approval, then merge
+After a reviewer approves, click **Merge pull request** → **Confirm merge**. If you add more changes after approval, ask for a fresh review.
+
+### 4. Clean up
+After merging, click **Delete branch** on the pull request page.
+
+## Adding more changes to an open pull request
+
+1. Open your pull request and click the **Files changed** tab, or switch to your branch using the branch dropdown on the repository's main page.
+2. Edit the file with the pencil icon.
+3. Click **Commit changes...** and choose **Commit directly to the `feature/short-description` branch** (your own branch, not `main`).
+
+The pull request updates automatically. Remember that new commits remove any existing approval.
 
 ## Keeping your branch up to date
 
-If `main` has moved on while you were working:
-```bash
-git checkout main
-git pull
-git checkout feature/short-description
-git merge main
-# fix any conflicts, then:
-git add .
-git commit
-git push
-```
+If `main` has moved on while you were working, the pull request page shows **This branch is out-of-date with the base branch**.
+1. Click **Update branch**.
+2. If it says there are conflicts, click **Resolve conflicts**. GitHub shows the conflicting lines marked with `<<<<<<<`, `=======` and `>>>>>>>`. Edit the file to keep what you want and delete those markers.
+3. Click **Mark as resolved**, then **Commit merge**.
 
 ## Reviewing a pull request
 
 1. Open the PR on GitHub and go to the **Files changed** tab.
-2. Leave comments on specific lines if something needs fixing.
-3. Click **Review changes** → **Approve** (or **Request changes**).
+2. Hover over a line and click the blue **+** to leave a comment on it.
+3. Click **Review changes** → **Approve** (or **Request changes**) → **Submit review**.
 
 ## Quick reference
 
-| Task | Command |
+| Task | Where in GitHub |
 |---|---|
-| See current branch and changes | `git status` |
-| List branches | `git branch` |
-| Switch branch | `git checkout <branch>` |
-| Get latest changes | `git pull` |
-| See commit history | `git log --oneline` |
-| Undo changes to a file (not committed) | `git restore <file>` |
-| Unstage a file | `git restore --staged <file>` |
+| Edit a file | Open the file → pencil icon |
+| Add a new file | **Add file** → **Create new file** |
+| Upload files | **Add file** → **Upload files** |
+| Switch branch | Branch dropdown at the top left of the file list |
+| See commit history | **Commits** link above the file list |
+| See what changed in a PR | PR → **Files changed** tab |
+| Undo a change | Edit the file again and commit the fix (or ask the reviewer for help) |
+| Find your pull requests | **Pull requests** tab |
