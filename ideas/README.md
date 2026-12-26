@@ -60,3 +60,5 @@ Everything happens in your browser:
 8. On the next page, click **Create pull request**, and add a reviewer in the right sidebar.
 
 Once someone approves it, click **Merge pull request**.
+
+Using git on your computer instead? See the [command-line instructions](../README-CLI.md#submitting-an-idea-from-the-command-line).

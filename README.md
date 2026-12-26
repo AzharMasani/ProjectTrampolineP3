@@ -37,6 +37,8 @@ Check your email (or https://github.com/notifications) and accept the collaborat
 ### 2. Open the repository
 Go to https://github.com/AzharMasani/ProjectTrampolineP3 and make sure you are signed in.
 
+> **Already comfortable with git on your computer?** See [README-CLI.md](README-CLI.md) for the command-line version.
+
 ## Everyday workflow (all in your browser)
 
 ### 1. Create a branch and add or edit a file
