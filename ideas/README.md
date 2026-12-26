@@ -48,14 +48,17 @@ Anything you're unsure about or want feedback on.
 
 ## Submitting an idea
 
-```bash
-git checkout main
-git pull
-git checkout -b idea/short-title
-# create ideas/YYYY-MM-DD_github-username_short-title.md
-git add ideas/
-git commit -m "Add idea: short title"
-git push -u origin idea/short-title
-```
+Everything happens in your browser:
 
-Then open a pull request on GitHub and ask for a review.
+1. Open the [`ideas/`](.) folder on GitHub.
+2. Click **Add file** → **Create new file**.
+3. In the name box, type your file name following the naming scheme above, for example `2026-12-05_azharmasani_bounce-height-tracker.md`.
+4. Paste the template above into the editor and fill it in.
+5. Click **Commit changes...**.
+6. Write a short message such as `Add idea: bounce height tracker`.
+7. Choose **Create a new branch for this commit and start a pull request**, name the branch `idea/short-title`, and click **Propose changes**.
+8. On the next page, click **Create pull request**, and add a reviewer in the right sidebar.
+
+Once someone approves it, click **Merge pull request**.
+
+Using git on your computer instead? See the [command-line instructions](../README-CLI.md#submitting-an-idea-from-the-command-line).
